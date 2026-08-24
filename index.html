@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Linux Monitor</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header><div><p class="eyebrow">LOCAL SYSTEM</p><h1>Linux Monitor</h1></div><p id="updated">Connecting…</p></header>
+    <section class="grid metrics">
+      <article><span>CPU usage</span><strong id="cpu">—</strong><div class="bar"><i id="cpu-bar"></i></div></article>
+      <article><span>Memory usage</span><strong id="memory">—</strong><small id="memory-detail">—</small><div class="bar"><i id="memory-bar"></i></div></article>
+      <article><span>Temperature</span><strong id="temperature">—</strong><small id="temperature-detail">Sensor unavailable</small></article>
+    </section>
+    <section class="grid details">
+      <article><h2>Disk usage</h2><div id="disks"></div></article>
+      <article><h2>Network totals</h2><div id="network"></div></article>
+      <article><h2>Active processes</h2><div id="processes"></div></article>
+    </section>
+  </main><script src="app.js"></script>
+</body>
+</html>
